@@ -1,6 +1,8 @@
 public interface Flyable {
-	//WeatherTower weatherTower;
+	protected WeatherTower weatherTower;
 
-	public abstract void ();
-	public registerTower(WeatherTower* p_tower);
+	public abstract void updateConditions();
+	public void registerTower(WeatherTower p_tower){ //WeatherTower* p_tower
+
+	}
 }
