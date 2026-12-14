@@ -1,4 +1,10 @@
 public class WeatherTower extends Tower {
-	public String getWeather(Coordinates p_coordinates);
-	public void changeWeather();
+	public String getWeather(Coordinates p_coordinates) {
+
+		return "test";
+	}
+
+	public void changeWeather() {
+
+	}
 }

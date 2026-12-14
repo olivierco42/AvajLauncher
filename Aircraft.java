@@ -4,15 +4,20 @@ public abstract class Aircraft implements Flyable {
 	Coordinates coordinates;
 	//new les coordonates losange noir
 
-	Aircraft(long p_id, String p_name, Coordinates p_coordinates) {
+	Aircraft(long p_id, String p_name, Coordinates p_coordinates) { //a mettre en protected
 		this.id = p_id;
 		this.name = p_name;
 		this.coordinates = p_coordinates;
 	}
-
-	//@Overidde
-	void updateConditions(WeatherTower p_tower) //WeatherTower *p_towe
-	{
-
+	
+	public void registerTower(WeatherTower p_tower) {
+		
 	}
+
+
+	//@Override
+	//public void updateConditions() //WeatherTower *p_tower
+	//{
+//
+	//}
 }

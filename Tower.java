@@ -6,7 +6,15 @@ public class Tower {
 	//stoque les instance de fly via register
 	//losange blanc pointant vers flyable
 
-	public void register(Flyable p_flyable); //Flyable* p_flyable
-	public void unregister(Flyable p_flyable); //Flyable* p_flyable
-	protected void conditionChande();
+	public void register(Flyable p_flyable) { //Flyable* p_flyable
+	
+	}
+	
+	public void unregister(Flyable p_flyable) { //Flyable* p_flyable
+	
+	}
+
+	protected void conditionChande() {
+		
+	}
 }

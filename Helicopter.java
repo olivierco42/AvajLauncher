@@ -1,7 +1,9 @@
-public class Helicopter extends Aicraft {
-	Helicopter(long p_id, string p_name, Coordonates p_coordonate);
+public class Helicopter extends Aircraft {
+	Helicopter(long p_id, String p_name, Coordinates p_coordinate) {
+		super(p_id, p_name, p_coordinate);
+	}
 
-	void updateConditions() {
+	public void updateConditions() {
 
 	}
 }
