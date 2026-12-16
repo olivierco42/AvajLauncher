@@ -1,6 +1,6 @@
 public class Ballon extends Aircraft {
-	Ballon(long p_id, String p_name, Coordinates p_coordinate) {
-		super(p_id, p_name, p_coordinate);
+	Ballon(String p_type, long p_id, String p_name, Coordinates p_coordinate) {
+		super(p_type, p_id, p_name, p_coordinate);
 	}
 
 	public void updateConditions() {

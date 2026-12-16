@@ -7,15 +7,14 @@ public class AircraftFactory {
 		switch(p_type) {
 			case "Balloon":
 				this.nextId += 1;
-				System.out.println(this.nextId);
-				return new Ballon(nextId, p_name, p_coordinates);
+				return new Ballon(p_type, nextId, p_name, p_coordinates);
 			case "JetPlane":
 				this.nextId += 1;
-				return new JetPlane(nextId, p_name, p_coordinates);
+				return new JetPlane(p_type, nextId, p_name, p_coordinates);
 			case "Helicopter":
 				this.nextId += 1;
-				return new Helicopter(nextId, p_name, p_coordinates);			
+				return new Helicopter(p_type, nextId, p_name, p_coordinates);
 		}
-		return new Helicopter(0, p_name, p_coordinates);
+			return new Helicopter(p_type, 0, p_name, p_coordinates); //a revoir
 	}
 }
