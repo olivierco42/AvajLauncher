@@ -29,6 +29,7 @@ public static void main(String[] args)
             //System.out.println(listFlyable.get(0).getClass().getSimpleName());
             weatherTower.register(listFlyable.get(i));
         }
+        weatherTower.getWeather(new Coordinates(0, 0, 0));
 	
 	//Factory.newAircraft("Balloon", "Balloon", new Coordinates(0, 0, 0));
 	//Factory.newAircraft("Balloon", "Balloon", new Coordinates(0, 0, 0));
